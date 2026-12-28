@@ -20,6 +20,5 @@ In the repository: Settings, Pages, Deploy from a branch, `main`, `/ (root)`.
 
 ## Still to add
 
-- Stills for three films on the Video page (12 years, Our Culture, A Seed of Hope). They show title cards for now.
 - Keyda and Telybot product videos and ads, and the finished Instagram posts. The six Keyda frames on the projects page are set in code from the month-one plan; swap in the real posts when you have them.
 - Electrolux and MTV work on the Creative page.
