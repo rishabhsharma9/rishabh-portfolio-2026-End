@@ -1,0 +1,20 @@
+/* The road, home page only. */
+html,body{overscroll-behavior:none}
+#menu:focus{outline:none}
+.stop.passed{border-top-color:#ffc44d}
+.stop[aria-current]{opacity:1}
+@media (min-height:560px){.stage{touch-action:pinch-zoom}}
+.auto{offset-path:path("M300 1475 L430 1432 L600 1385 L780 1345 L950 1308 L1120 1272 L1300 1230 L1480 1188 L1590 1160 L1760 1112 L1905 1066 L1985 1032 L2036 998 L2046 972 L2030 948 L2034 925 L2070 908 L2140 888 L2250 866 L2400 831 L2470 810 L2520 787 L2538 768 L2520 748 L2478 729");offset-rotate:0deg;offset-anchor:50% 94%}
+.stage,.stage *{box-sizing:border-box}
+.panel{position:absolute;width:min(34%,500px);top:50%;transform:translateY(-54%);animation:rise .7s .7s cubic-bezier(.2,.7,.2,1) backwards}
+.p2{right:4.5%}.p3,.p4,.p5{left:4.5%}
+.sky{animation:rise .7s .5s cubic-bezier(.2,.7,.2,1) backwards}
+.stop{flex:1 1 0;min-width:0;min-height:48px;padding:8px 0 0;border:0;border-top:4px solid rgba(255,241,207,.45);opacity:.82;background:none;color:#fff1cf;font:600 17px/1 Mukta,sans-serif;text-align:left;cursor:pointer}
+.stop:focus-visible,.stage a:focus-visible,.stage button:focus-visible{outline:3px solid #ffffff;outline-offset:3px}
+.sideR{background:linear-gradient(270deg,rgba(7,28,34,.94) 0%,rgba(7,28,34,.88) 34%,rgba(7,28,34,0) 47%)}
+.sideL{background:linear-gradient(90deg,rgba(7,28,34,.94) 0%,rgba(7,28,34,.88) 32%,rgba(7,28,34,0) 46%)}
+@keyframes rise{from{opacity:0;translate:0 22px}}
+@media (max-width:760px){.panel{left:22px;right:22px;width:auto;top:auto;bottom:118px;transform:none}
+.sideR,.sideL{background:linear-gradient(0deg,rgba(9,32,39,1) 0%,rgba(9,32,39,.98) 42%,rgba(7,28,34,0) 58%)}
+.stop{font-size:0}.openimg{top:auto !important;bottom:0;height:71% !important;object-position:64% 100% !important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 26%);mask-image:linear-gradient(180deg,transparent 0,#000 26%)}}
+@media (prefers-reduced-motion:reduce){.panel,.sky{animation:none}.move{transition:none !important}}

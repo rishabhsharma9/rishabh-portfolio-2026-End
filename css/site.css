@@ -1,0 +1,70 @@
+/* Rishabh Sharma portfolio. Shared by every page. */
+
+/* Base */
+body{margin:0;background:#0d2b33}
+img{height:auto}
+a{color:#fff1cf}
+a:where(:hover){color:#ffffff}
+a:hover{text-underline-offset:4px}
+main,main *{box-sizing:border-box}
+[hidden]{display:none !important}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #ffffff;outline-offset:3px}
+
+/* Repeated pieces */
+.picture{display: block; width: 100%; height: auto}
+.section{padding-left: clamp(22px, 4.5vw, 84px); padding-right: clamp(22px, 4.5vw, 84px); padding-top: clamp(56px, 7vw, 104px)}
+.heading{margin: 0; font-size: clamp(44px, 5.4vw, 84px); line-height: 0.92; font-weight: 700}
+.intro{margin: 0; max-width: 46ch; font-family: Mukta, sans-serif; font-size: 18px; line-height: 1.5}
+.section-head{display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 40px; margin-bottom: 26px}
+.nav-link{display: inline-flex; align-items: center; min-height: 44px; color: #fff1cf; text-decoration: none}
+.small-text{margin: 6px 0 0; font-family: Mukta, sans-serif; font-size: 18px; line-height: 1.5}
+.button{display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; border: 0; background: #ffc44d; color: #0d2b33; font-family: Mukta, sans-serif; font-size: 18px; font-weight: 700; cursor: pointer; text-decoration: none}
+.topbar{padding-left: clamp(22px, 4.5vw, 84px); padding-right: clamp(22px, 4.5vw, 84px); padding-top: 14px; padding-bottom: 14px; display: flex; justify-content: space-between; align-items: center; font-family: Mukta, sans-serif; font-size: 17px; font-weight: 700}
+.name-link{display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none}
+.footer-road{display: block; width: 100%; height: clamp(420px, 52vw, 760px); object-fit: cover; object-position: 50% 20%}
+.footer-shade{position: absolute; inset: 0; background: linear-gradient(180deg, #0d2b33 0%, rgba(13,43,51,.35) 34%, rgba(13,43,51,0) 60%)}
+.footer-text{position: absolute; left: clamp(22px, 4.5vw, 84px); right: 22px; top: 13%}
+.footer-title{margin: 0 0 22px; font-size: clamp(48px, 6.6vw, 104px); line-height: 0.9; font-weight: 700}
+.links{display: flex; flex-wrap: wrap; gap: 2px 24px}
+.next-link{display: inline-flex; align-items: center; min-height: 52px; font-family: Mukta, sans-serif; font-size: 18px; font-weight: 700; color: #fff1cf}
+.ruled{border-top: 3px solid currentColor; padding-top: 14px}
+.item-title{margin: 0; font-size: clamp(28px, 2.4vw, 36px); line-height: 1; font-weight: 700}
+.item-text{margin: 10px 0 0; font-family: Mukta, sans-serif; font-size: 18px; line-height: 1.5}
+.film{display: block; color: #fff1cf; text-decoration: none}
+.film-frame{position: relative}
+.play{position: absolute; left: 16px; bottom: 16px; width: 56px; height: 56px; background: #ffc44d; display: flex; align-items: center; justify-content: center}
+.film-title{margin: 16px 0 0; font-size: clamp(26px, 2.3vw, 34px); line-height: 1; font-weight: 700}
+.slide{position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .35s}
+.thumb{padding: 0; border: 4px solid; border-color: transparent; background: none; cursor: pointer; min-width: 0}
+.tool-row{display: grid; grid-template-columns: minmax(0, 1fr) clamp(110px, 17vw, 250px); gap: 20px 40px; align-items: center; padding: 18px 0; border-top: 3px solid #0d2b33; color: #0d2b33; text-decoration: none}
+.tool-name{margin: 0; font-size: clamp(46px, 8.6vw, 132px); line-height: .84; font-weight: 700; padding-top: .08em}
+.tool-text{margin: 8px 0 0; font-family: Mukta, sans-serif; font-size: 18px; line-height: 1.5}
+.see-link{font-weight: 700; text-decoration: underline; text-underline-offset: 4px}
+.page-head{padding-left: clamp(22px, 4.5vw, 84px); padding-right: clamp(22px, 4.5vw, 84px); padding-top: clamp(32px, 5vw, 72px)}
+.lead{margin: 30px 0 0; max-width: 32ch; font-size: clamp(24px, 2.3vw, 34px); line-height: 1.15; font-weight: 500}
+.footer{position: relative; margin-top: clamp(72px, 9vw, 140px); overflow: hidden; color: #fff1cf; background: #0d2b33}
+.crop-4x3{display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 40%}
+.strip-item{flex: 0 0 clamp(250px, 32vw, 480px)}
+.grid-4{display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; align-items: start; margin-top: 20px}
+.point-title{margin: 0; font-size: 30px; line-height: 1; font-weight: 700}
+.page-title{margin: 0; font-size: clamp(64px, 14.5vw, 222px); line-height: 0.8; font-weight: 700; color: #ffc44d}
+.grid-2{display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; margin-top: 20px}
+.board-foot{display: flex; justify-content: space-between; font-size: 36px; line-height: 1; font-weight: 600}
+.job-title{margin: 0; font-size: clamp(38px, 4.2vw, 64px); line-height: 0.98; font-weight: 700; text-wrap: balance}
+.job-text{margin: 18px 0 0; font-family: Mukta, sans-serif; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.5}
+.job-note{margin: 14px 0 0; font-family: Mukta, sans-serif; font-size: clamp(16px, 1.25vw, 18px); line-height: 1.45; font-weight: 700; color: #ffc44d}
+.grid-3{display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; margin-top: 20px}
+.row{display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 40px; padding: 20px 0; border-top: 2px solid rgba(255,241,207,.45)}
+.row-title{margin: 0; flex: 1 1 320px; font-size: clamp(32px, 3.4vw, 52px); line-height: 1; font-weight: 700}
+.row-text{margin: 0; flex: 1 1 320px; font-family: Mukta, sans-serif; font-size: 18px; line-height: 1.5}
+.titlecard{padding:22px !important;font:700 clamp(40px,4.6vw,72px)/.9 Khand,sans-serif !important;color:#fff1cf !important}
+
+/* Work pages */
+main *{box-sizing:border-box}
+@media (max-width:760px){.g{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px !important}.g1{grid-template-columns:minmax(0,1fr) !important}.g .wide{grid-column:1/-1}.g>*{grid-column:auto !important;grid-row:auto !important}.g>.wide{grid-column:1/-1 !important}}
+.strip{scrollbar-color:#ffc44d transparent}
+@media (max-width:760px){.spread{padding:40px 22px !important}}
+.vid:hover h3{color:#ffc44d}
+@media (max-width:760px){.th{grid-template-columns:repeat(5,minmax(0,1fr)) !important}}
+@media (prefers-reduced-motion:reduce){img{transition:none !important}}
+.tool:hover h2{color:#b3261e}
